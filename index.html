@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#07040f">
+<title>XDFAMILY ➜ Tulisan Keren & Font Aesthetic Online</title>
+<meta name="description" content="XDFAMILY: generator tulisan keren, font aesthetic, dan huruf unik. Ketik, pilih gaya, lalu salin.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" charset="utf-8" defer></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="bar"><a class="brand" href="./">XDFAMILY</a></header>
+
+<main>
+  <section class="hero">
+    <div class="frame">
+      <video src="video-anime.mp4" autoplay muted loop playsinline preload="auto"
+             disablepictureinpicture disableremoteplayback tabindex="-1"></video>
+    </div>
+    <h1 class="neon">XDFAMILY</h1>
+    <p class="sub">Ketik namamu, pilih gaya, lalu salin. Gratis dan tanpa daftar.</p>
+  </section>
+
+  <section class="tool">
+    <label for="in" class="sr">Teks kamu</label>
+    <textarea id="in" maxlength="100" rows="2" placeholder="Ketik teks di sini..." autocomplete="off" spellcheck="false"></textarea>
+    <ul id="list"></ul>
+    <button id="more" type="button">Muat lebih banyak</button>
+  </section>
+</main>
+
+<footer>Dibuat oleh grup XDFAMILY</footer>
+<audio id="bgm" src="music.mp3" loop preload="none"></audio>
+<button id="music" type="button" aria-pressed="false">♪ Putar musik</button>
+<div id="toast" role="status" aria-live="polite">Teks berhasil disalin!</div>
+</body>
+</html>
